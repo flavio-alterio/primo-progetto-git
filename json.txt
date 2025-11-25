@@ -1,0 +1,199 @@
+[{
+    "extId": "T-20250101-0001",
+    "customerId": "CUST-001",
+    "merchantId": "M-FOOD-01",
+    "amountMinor": 1299,
+    "currency": "EUR",
+    "eventTime": "2025-01-01T09:42:11Z",
+    "status": "APPROVED",
+    "channel": "POS",
+    "tags": [
+      "breakfast",
+      "promo"
+    ]
+  },
+  {
+    "extId": "T-20250101-0002",
+    "customerId": "CUST-002",
+    "merchantId": "M-FOOD-01",
+    "amountMinor": 2599,
+    "currency": "EUR",
+    "eventTime": "2025-01-01T10:05:31Z",
+    "status": "DECLINED",
+    "channel": "ECOM",
+    "tags": [
+      "cart",
+      "retry"
+    ]
+  },
+  {
+    "extId": "T-20250102-0003",
+    "customerId": "CUST-001",
+    "merchantId": "M-TECH-02",
+    "amountMinor": 5099,
+    "currency": "EUR",
+    "eventTime": "2025-01-02T14:10:45Z",
+    "status": "APPROVED",
+    "channel": "APP",
+    "tags": [
+      "electronics"
+    ]
+  },
+  {
+    "extId": "T-20250103-0004",
+    "customerId": "CUST-003",
+    "merchantId": "M-TECH-02",
+    "amountMinor": 1999,
+    "currency": "EUR",
+    "eventTime": "2025-01-03T16:22:05Z",
+    "status": "DECLINED",
+    "channel": "ECOM",
+    "tags": [
+      "accessories"
+    ]
+  },
+  {
+    "extId": "T-20250103-0005",
+    "customerId": "CUST-004",
+    "merchantId": "M-FOOD-01",
+    "amountMinor": 899,
+    "currency": "EUR",
+    "eventTime": "2025-01-03T08:05:12Z",
+    "status": "APPROVED",
+    "channel": "POS",
+    "tags": [
+      "coffee"
+    ]
+  },
+  {
+    "extId": "T-20250104-0006",
+    "customerId": "CUST-002",
+    "merchantId": "M-TRAVEL-03",
+    "amountMinor": 150099,
+    "currency": "EUR",
+    "eventTime": "2025-01-04T11:45:00Z",
+    "status": "APPROVED",
+    "channel": "APP",
+    "tags": [
+      "booking",
+      "flight"
+    ]
+  },
+  {
+    "extId": "T-20250104-0007",
+    "customerId": "CUST-005",
+    "merchantId": "M-TRAVEL-03",
+    "amountMinor": 150099,
+    "currency": "EUR",
+    "eventTime": "2025-01-04T12:10:00Z",
+    "status": "REVERSED",
+    "channel": "APP",
+    "tags": [
+      "refund"
+    ]
+  },
+  {
+    "extId": "T-20250105-0008",
+    "customerId": "CUST-006",
+    "merchantId": "M-TECH-02",
+    "amountMinor": 3099,
+    "currency": "EUR",
+    "eventTime": "2025-01-05T09:00:00Z",
+    "status": "APPROVED",
+    "channel": "ECOM",
+    "tags": [
+      "peripherals"
+    ]
+  },
+  {
+    "extId": "T-20250106-0009",
+    "customerId": "CUST-001",
+    "merchantId": "M-FOOD-01",
+    "amountMinor": 1599,
+    "currency": "EUR",
+    "eventTime": "2025-01-06T13:15:00Z",
+    "status": "APPROVED",
+    "channel": "POS",
+    "tags": [
+      "lunch"
+    ]
+  },
+  {
+    "extId": "T-20250107-0010",
+    "customerId": "CUST-003",
+    "merchantId": "M-FOOD-01",
+    "amountMinor": 2199,
+    "currency": "EUR",
+    "eventTime": "2025-01-07T19:30:00Z",
+    "status": "DECLINED",
+    "channel": "POS",
+    "tags": [
+      "dinner"
+    ]
+  },
+  {
+    "extId": "T-20250108-0011",
+    "customerId": "CUST-004",
+    "merchantId": "M-TECH-02",
+    "amountMinor": 9999,
+    "currency": "EUR",
+    "eventTime": "2025-01-08T10:10:10Z",
+    "status": "APPROVED",
+    "channel": "ECOM",
+    "tags": [
+      "tablet"
+    ]
+  },
+  {
+    "extId": "T-20250108-0012",
+    "customerId": "CUST-004",
+    "merchantId": "M-TECH-02",
+    "amountMinor": 2999,
+    "currency": "EUR",
+    "eventTime": "2025-01-08T11:10:10Z",
+    "status": "REVERSED",
+    "channel": "ECOM",
+    "tags": [
+      "refund"
+    ]
+  },
+  {
+    "extId": "T-20250109-0013",
+    "customerId": "CUST-005",
+    "merchantId": "M-TRAVEL-03",
+    "amountMinor": 4500,
+    "currency": "EUR",
+    "eventTime": "2025-01-09T07:45:00Z",
+    "status": "APPROVED",
+    "channel": "APP",
+    "tags": [
+      "train"
+    ]
+  },
+  {
+    "extId": "T-20250110-0014",
+    "customerId": "CUST-002",
+    "merchantId": "M-FOOD-01",
+    "amountMinor": 1299,
+    "currency": "EUR",
+    "eventTime": "2025-01-10T08:20:00Z",
+    "status": "APPROVED",
+    "channel": "POS",
+    "tags": [
+      "breakfast"
+    ]
+  },
+  {
+    "extId": "T-20250110-0015",
+    "customerId": "CUST-006",
+    "merchantId": "M-TECH-02",
+    "amountMinor": 45999,
+    "currency": "EUR",
+    "eventTime": "2025-01-10T18:05:00Z",
+    "status": "DECLINED",
+    "channel": "ECOM",
+    "tags": [
+      "laptop"
+    ]
+  }
+]

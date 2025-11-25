@@ -1,0 +1,4 @@
+eu\proxima\etl\tab\Dto.class
+eu\proxima\etl\json\ReadJson.class
+eu\proxima\etl\util\Hibernate.class
+eu\proxima\etl\Etl.class
